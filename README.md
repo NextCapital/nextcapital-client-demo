@@ -10,12 +10,6 @@ A simple application that demonstrates how to integrate with the NextCapital Cli
 👉 NOTE: This repo is public! 👈
 -->
 
-## IMPORTANT NOTE
-
-This repo is a BLC-org clone of the public `@nextcapital/nextcapital-client-demo` repo. This repo is intended for development on GS dev workspaces, since the `@nextcapital` GitHub org is not allowed there.
-
-As such, since the public repo is what our partners actually consume, *any changes here must be mirrored to the public GitHub org after merge*! This mirroring must be done via your MacBook.
-
 ## Full Documentation
 
 Full documentation for the `@nextcapital/client` package can be found at the wiki:
